@@ -2,7 +2,7 @@
 
 # ESS Battery Cycle Life Prediction
 
-**초기 100사이클 데이터만으로 리튬이온 배터리 수명(80% EOL)을 조기 예측하고, 배치 간 일반화 한계를 정량 진단한 프로젝트**
+**초기 100사이클 데이터만으로 리튬이온 배터리 수명(80% EOL)을 조기 예측하고, 배치 간 일반화 한계를 정량 진단**
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
