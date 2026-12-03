@@ -221,8 +221,8 @@ flowchart LR
 ## 환경 설정 및 재현
 
 ```bash
-git clone https://github.com/syntechkorea/ess-battery-project.git
-cd ess-battery-project
+git clone https://github.com/syntechkorea/battery-cycle-life-forecast.git
+cd battery-cycle-life-forecast
 pip install -r requirements.txt
 
 # 1) data/README.md 안내에 따라 data.matr.io에서 원본 .mat 파일 3개를 data/에 배치
